@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Pokeball</title>
+  <desc id="desc">Pokeball rouge et blanche decorative</desc>
+  <circle cx="80" cy="80" r="74" fill="#ffffff" stroke="#111111" stroke-width="12"/>
+  <path d="M80 6a74 74 0 0 1 74 74H6A74 74 0 0 1 80 6Z" fill="#e3350d"/>
+  <path d="M6 80h148" stroke="#111111" stroke-width="12"/>
+  <circle cx="80" cy="80" r="24" fill="#ffffff" stroke="#111111" stroke-width="12"/>
+  <circle cx="80" cy="80" r="10" fill="#d9d9d9"/>
+</svg>
